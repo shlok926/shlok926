@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **31.5°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **23.7°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html" target="_blank">Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign</a>
+  <a href="https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html" target="_blank">pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://unkernel.dev" target="_blank">Unkernel: Real Linux kernel, compiled to WebAssembly</a>
+  <a href="https://cs.stanford.edu/~knuth/moratorium.html" target="_blank">Donald Knuth suspends error bounties due to an influx of AI-generated reports</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"Amateurs hack systems, professionals hack people." – Bruce Schneier</i>
+  <i>"Security is a process, not a product." – Bruce Schneier</i>
   <!-- QUOTE_END -->
 </p>
 
