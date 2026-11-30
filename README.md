@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **21.9°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **28.9°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html" target="_blank">pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts</a>
+  <a href="https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html" target="_blank">Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/" target="_blank">Why I can't sell you a €1 email inbox</a>
+  <a href="https://cyrusjavan.com/posts/solving-with-uniqueness/" target="_blank">Sudoku's Hidden Rule</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"In the world of cyber security, the last thing you want is a target painted on your back." – Anonymous</i>
+  <i>"Security is a process, not a product." – Bruce Schneier</i>
   <!-- QUOTE_END -->
 </p>
 
