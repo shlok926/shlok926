@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **15.7°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **28.7°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html" target="_blank">WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread</a>
+  <a href="https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html" target="_blank">Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://www.aboutamazon.com/amazon-ergo" target="_blank">Amazon Ergo: A fast, cost-effective open-weights model</a>
+  <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank">NSA advises immediate transition to post-quantum cryptography</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"Cybersecurity is a shared responsibility, and it boils down to this: in cybersecurity, the more systems we secure, the more secure we all are." – Jeh Johnson</i>
+  <i>"By far, the greatest danger of Artificial Intelligence is that people conclude too early that they understand it." – Eliezer Yudkowsky</i>
   <!-- QUOTE_END -->
 </p>
 
