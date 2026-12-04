@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **31.1°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **22.7°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html" target="_blank">U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs</a>
+  <a href="https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html" target="_blank">Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/" target="_blank">Keeping HTTPS Connections Safe in Chrome</a>
+  <a href="https://an.dywa.ng/ecc.html" target="_blank">Did AI rediscover a cryptographic attack NSA had known since 2015?</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"Technology trust is a good thing, but control is a better one." – Stephane Nappo</i>
+  <i>"Some people worry that artificial intelligence will make us feel inferior, but then, anybody in his right mind should have an inferiority complex every time he looks at a flower." – Alan Kay</i>
   <!-- QUOTE_END -->
 </p>
 
