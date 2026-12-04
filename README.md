@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **28.7°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **31.1°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html" target="_blank">Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems</a>
+  <a href="https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html" target="_blank">U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank">NSA advises immediate transition to post-quantum cryptography</a>
+  <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/" target="_blank">Keeping HTTPS Connections Safe in Chrome</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"By far, the greatest danger of Artificial Intelligence is that people conclude too early that they understand it." – Eliezer Yudkowsky</i>
+  <i>"Technology trust is a good thing, but control is a better one." – Stephane Nappo</i>
   <!-- QUOTE_END -->
 </p>
 
