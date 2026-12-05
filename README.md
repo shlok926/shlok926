@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **30.3°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **22.2°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html" target="_blank">Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months</a>
+  <a href="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html" target="_blank">OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://echo.ls/dots-cwc/" target="_blank">My OpenAI Dot made a discovery without me asking</a>
+  <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"Amateurs hack systems, professionals hack people." – Bruce Schneier</i>
+  <i>"The question of whether a computer can think is no more interesting than the question of whether a submarine can swim." – Edsger W. Dijkstra</i>
   <!-- QUOTE_END -->
 </p>
 
