@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **29.9°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)**
   <!-- WEATHER_END -->
 </p>
 
@@ -39,7 +39,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://microsoft.ai/news/mai-transcribe-2-5/" target="_blank">MAI Transcribe 2.5: The new frontier of speech recognition</a>
+  <a href="https://hy.tencent.ai/research/hymath?langVersion=en" target="_blank">Making Open-Source Models Reliable Research Assistants for Mathematicians</a>
   <!-- NEWS_END -->
 
 
