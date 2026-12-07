@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **30.4°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html" target="_blank">OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing</a>
+  <a href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html" target="_blank">New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://hy.tencent.ai/research/hymath?langVersion=en" target="_blank">Making Open-Source Models Reliable Research Assistants for Mathematicians</a>
+  <a href="https://www.math.ias.edu/~bhatt/resolutions/index.html" target="_blank">Anonymous Lean proof of resolution of singularities</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"In the world of cyber security, the last thing you want is a target painted on your back." – Anonymous</i>
+  <i>"Amateurs hack systems, professionals hack people." – Bruce Schneier</i>
   <!-- QUOTE_END -->
 </p>
 
