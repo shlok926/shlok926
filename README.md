@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **30.4°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **19.4°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html" target="_blank">New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available</a>
+  <a href="https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html" target="_blank">AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://www.math.ias.edu/~bhatt/resolutions/index.html" target="_blank">Anonymous Lean proof of resolution of singularities</a>
+  <a href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank">Unprivileged users can hijack TCP ports on Linux kernels since 4.11</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"Amateurs hack systems, professionals hack people." – Bruce Schneier</i>
+  <i>"Technology trust is a good thing, but control is a better one." – Stephane Nappo</i>
   <!-- QUOTE_END -->
 </p>
 
