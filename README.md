@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **19.4°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **23.1°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html" target="_blank">AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets</a>
+  <a href="https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html" target="_blank">5 AI Attacks of 2026: What to Test on Your Website Now</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank">Unprivileged users can hijack TCP ports on Linux kernels since 4.11</a>
+  <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank">Nano Banana 3</a>
   <!-- NEWS_END -->
 
 
