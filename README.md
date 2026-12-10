@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **19.9°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **20.2°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html" target="_blank">Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign</a>
+  <a href="https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html" target="_blank">Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://soghoian.net/blog/internet-needs-new-locks/" target="_blank">The internet needs new locks. Don't let NSA pick them</a>
+  <a href="http://blog.rongarret.info/2026/12/worst-car-rental-ever.html" target="_blank">Worst. Car Rental. Ever.</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"If you think technology can solve your security problems, then you don't understand the problems and you don't understand the technology." – Bruce Schneier</i>
+  <i>"In the world of cyber security, the last thing you want is a target painted on your back." – Anonymous</i>
   <!-- QUOTE_END -->
 </p>
 
