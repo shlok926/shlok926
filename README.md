@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **20.2°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **26.5°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html" target="_blank">Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation</a>
+  <a href="https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html" target="_blank">Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="http://blog.rongarret.info/2026/12/worst-car-rental-ever.html" target="_blank">Worst. Car Rental. Ever.</a>
+  <a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants" target="_blank">Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"In the world of cyber security, the last thing you want is a target painted on your back." – Anonymous</i>
+  <i>"Hardware is easy to protect: lock it in a room, chain it to a desk, or buy a spare. Information poses more of a problem." – Bruce Schneier</i>
   <!-- QUOTE_END -->
 </p>
 
