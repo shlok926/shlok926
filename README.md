@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **19.2°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **26.3°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html" target="_blank">China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200</a>
+  <a href="https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html" target="_blank">Your CI/CD Pipeline Has Production Access. Who Controls It?</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://gravitylinux.org/blog/m4-release/" target="_blank">Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</a>
+  <a href="https://api-docs.deepseek.com/zh-cn/updates/" target="_blank">DeepSeek-v4.1-Flash-1214</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"Cybersecurity is a shared responsibility, and it boils down to this: in cybersecurity, the more systems we secure, the more secure we all are." – Jeh Johnson</i>
+  <i>"If you think technology can solve your security problems, then you don't understand the problems and you don't understand the technology." – Bruce Schneier</i>
   <!-- QUOTE_END -->
 </p>
 
