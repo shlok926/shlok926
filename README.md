@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html" target="_blank">Your CI/CD Pipeline Has Production Access. Who Controls It?</a>
+  <a href="https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html" target="_blank">2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://api-docs.deepseek.com/zh-cn/updates/" target="_blank">DeepSeek-v4.1-Flash-1214</a>
+  <a href="https://jonathannen.com/principles-of-loop-engineering/" target="_blank">Principles of Loop Engineering</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"If you think technology can solve your security problems, then you don't understand the problems and you don't understand the technology." – Bruce Schneier</i>
+  <i>"Amateurs hack systems, professionals hack people." – Bruce Schneier</i>
   <!-- QUOTE_END -->
 </p>
 
