@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **26.3°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **32.2°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html" target="_blank">2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027</a>
+  <a href="https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html" target="_blank">24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://jonathannen.com/principles-of-loop-engineering/" target="_blank">Principles of Loop Engineering</a>
+  <a href="https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved" target="_blank">I don't want to brag but I solved cell phones in the classroom</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"Amateurs hack systems, professionals hack people." – Bruce Schneier</i>
+  <i>"One of the main cyber-risks is to think they don’t exist." – Stephane Nappo</i>
   <!-- QUOTE_END -->
 </p>
 
