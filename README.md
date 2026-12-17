@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **27.2°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **18.8°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html" target="_blank">To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17</a>
+  <a href="https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html" target="_blank">Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://news.ycombinator.com/item?id=50927980" target="_blank">Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</a>
+  <a href="https://mistral.ai/news/mistral-5/" target="_blank">Mistral 5 Nano and Flash</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"Hardware is easy to protect: lock it in a room, chain it to a desk, or buy a spare. Information poses more of a problem." – Bruce Schneier</i>
+  <i>"Artificial intelligence is the new electricity." – Andrew Ng</i>
   <!-- QUOTE_END -->
 </p>
 
