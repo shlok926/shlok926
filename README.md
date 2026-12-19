@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **24.7°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **29.4°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html" target="_blank">New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</a>
+  <a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html" target="_blank">Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank">Expanding our safeguards on AI research</a>
+  <a href="https://news.ycombinator.com/item?id=50962809" target="_blank">Wix refunded my com domain transfer, locked my account, and now claims ownership</a>
   <!-- NEWS_END -->
 
 
