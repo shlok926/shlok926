@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **17.9°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **26.4°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html" target="_blank">Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365</a>
+  <a href="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html" target="_blank">Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1" target="_blank">Opus 5.6 can't write a tokenizer</a>
+  <a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27" target="_blank">Claude won't finish an XSS audit on my own website without “Defense Access”</a>
   <!-- NEWS_END -->
 
 
