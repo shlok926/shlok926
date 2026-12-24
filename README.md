@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **28.1°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **27.0°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html" target="_blank">Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</a>
+  <a href="https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html" target="_blank">Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://openai.com/index/surprising-agent-behavior-in-eim1/" target="_blank">A sonnet for another machine</a>
+  <a href="https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct" target="_blank">Judge Bans Meta Glasses Effective Immediately in the Netherlands</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"We are entering a new world. The technologies of machine learning, speech recognition, and natural language understanding are reaching a nexus of capability." – Bill Gates</i>
+  <i>"Hardware is easy to protect: lock it in a room, chain it to a desk, or buy a spare. Information poses more of a problem." – Bruce Schneier</i>
   <!-- QUOTE_END -->
 </p>
 
