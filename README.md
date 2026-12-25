@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **27.2°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **19.8°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html" target="_blank"> Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords</a>
+  <a href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html" target="_blank">Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/" target="_blank">Ruby 4.1.0 Released</a>
+  <a href="https://freenet.org/about/news/freenet-1-0/" target="_blank">Freenet 1.0</a>
   <!-- NEWS_END -->
 
 
@@ -63,7 +63,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"Amateurs hack systems, professionals hack people." – Bruce Schneier</i>
+  <i>"In the world of cyber security, the last thing you want is a target painted on your back." – Anonymous</i>
   <!-- QUOTE_END -->
 </p>
 
