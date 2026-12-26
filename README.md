@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **19.8°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **26.0°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,7 +34,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html" target="_blank">Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</a>
+  <a href="https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html" target="_blank">INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
