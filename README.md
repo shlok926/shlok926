@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **26.0°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **27.0°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -34,12 +34,12 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html" target="_blank">INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects</a>
+  <a href="https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html" target="_blank">Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://freenet.org/about/news/freenet-1-0/" target="_blank">Freenet 1.0</a>
+  <a href="https://github.com/MaxGramser/homeassistant_espscreen" target="_blank">Show HN: Touch screens for Home Assistant – esphome / lvgl</a>
   <!-- NEWS_END -->
 
 
