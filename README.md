@@ -14,7 +14,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **26.8°C**
+  📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **25.7°C**
   <!-- WEATHER_END -->
 </p>
 
@@ -39,7 +39,7 @@ I build at the intersection of Cyber Security, Artificial Intelligence, and Quan
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap" target="_blank">Frontier AI arrives in laptop-sized open models approximately 11 months later</a>
+  <a href="https://eprint.iacr.org/2026/3595" target="_blank">New Collision Attacks on SHA-512 (37- and 38-step practical collisions)</a>
   <!-- NEWS_END -->
 
 
