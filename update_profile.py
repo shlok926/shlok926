@@ -1,5 +1,6 @@
 import urllib.request
 import xml.etree.ElementTree as ET
+import html
 import json
 import re
 import random
@@ -23,6 +24,34 @@ quotes = [
     '"Technology trust is a good thing, but control is a better one." – Stephane Nappo',
     '"One of the main cyber-risks is to think they don’t exist." – Stephane Nappo',
 ]
+
+def fetch_latest_cve():
+    """Fetch the latest published CVE from the GitHub Advisory Database."""
+    url = 'https://api.github.com/advisories?per_page=10'
+    try:
+        req = urllib.request.Request(
+            url,
+            headers={
+                'User-Agent': 'Mozilla/5.0',
+                'Accept': 'application/vnd.github+json',
+            },
+        )
+        response = urllib.request.urlopen(req, timeout=10)
+        advisories = json.loads(response.read().decode())
+
+        for adv in advisories:
+            cve_id = adv.get('cve_id')
+            if not cve_id:
+                continue
+            summary = html.escape(adv.get('summary') or 'Security Advisory')
+            severity = (adv.get('severity') or '').upper()
+            link = adv.get('html_url') or f'https://nvd.nist.gov/vuln/detail/{cve_id}'
+            sev_tag = f' [{severity}]' if severity else ''
+            return f'<a href="{link}" target="_blank">{cve_id}{sev_tag}: {summary}</a>'
+        return None
+    except Exception as e:
+        print(f"Error fetching latest CVE: {e}")
+        return None
 
 def fetch_latest_rss_item(url):
     try:
@@ -52,7 +81,7 @@ def fetch_weather():
         temp = data['current_weather']['temperature']
         
         # Format the badge natively
-        return f"📍 **Pune, India** | 🕒 **IST (UTC+5:30)** | ⛅ **{temp}°C**"
+        return f"📍 Pune, India | 🕒 IST (UTC+5:30) | ⛅ {temp}°C"
     except Exception as e:
         print(f"Error fetching weather: {e}")
         return "📍 **Pune, India** | 🕒 **IST (UTC+5:30)**"
@@ -60,12 +89,11 @@ def fetch_weather():
 def update_readme():
     readme_path = 'README.md'
     
-    # RSS Feeds for Cybersecurity News and Tech News
-    cve_feed = "https://feeds.feedburner.com/TheHackersNews"
+    # RSS Feed for Tech News
     news_feed = "https://news.ycombinator.com/rss"
     
     print("Fetching latest CVE...")
-    cve_item = fetch_latest_rss_item(cve_feed)
+    cve_item = fetch_latest_cve()
     if not cve_item:
         cve_item = "Stay tuned for the latest CVE updates."
         
