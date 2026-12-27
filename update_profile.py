@@ -80,11 +80,11 @@ def fetch_weather():
         data = json.loads(response.read().decode())
         temp = data['current_weather']['temperature']
         
-        # Format the badge natively
-        return f"📍 Pune, India | 🕒 IST (UTC+5:30) | ⛅ {temp}°C"
+        # Format the badge natively using HTML bold since it sits inside <p align="center">
+        return f"📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>{temp}°C</b>"
     except Exception as e:
         print(f"Error fetching weather: {e}")
-        return "📍 **Pune, India** | 🕒 **IST (UTC+5:30)**"
+        return "📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b>"
 
 def update_readme():
     readme_path = 'README.md'
