@@ -10,7 +10,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>19.2°C</b>
+  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>26.4°C</b>
   <!-- WEATHER_END -->
 </p>
 
@@ -37,12 +37,12 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://github.com/advisories/GHSA-j9p8-jr9h-jf4f" target="_blank">CVE-2026-159116 [MEDIUM]: Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()</a>
+  Stay tuned for the latest CVE updates.
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://twitter.com/addyosmani/status/2137276318526148657" target="_blank">Anthropic engineer confirms putting a trojan in Claude Desktop</a>
+  <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank">Google says attacker copied Gemini 4 Hydrogen and Carbon code</a>
   <!-- NEWS_END -->
 
 
@@ -74,6 +74,6 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"Technology trust is a good thing, but control is a better one." – Stephane Nappo</i>
+  <i>"Amateurs hack systems, professionals hack people." – Bruce Schneier</i>
   <!-- QUOTE_END -->
 </p>
