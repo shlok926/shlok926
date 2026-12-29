@@ -10,7 +10,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>23.7°C</b>
+  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>19.2°C</b>
   <!-- WEATHER_END -->
 </p>
 
@@ -37,12 +37,12 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://github.com/advisories/GHSA-wm65-64rq-rh8r" target="_blank">CVE-2026-55560 [HIGH]: WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment</a>
+  <a href="https://github.com/advisories/GHSA-j9p8-jr9h-jf4f" target="_blank">CVE-2026-159116 [MEDIUM]: Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://www.openssh.org/releasenotes.html" target="_blank">OpenSSH 10.7 Released</a>
+  <a href="https://twitter.com/addyosmani/status/2137276318526148657" target="_blank">Anthropic engineer confirms putting a trojan in Claude Desktop</a>
   <!-- NEWS_END -->
 
 
@@ -74,6 +74,6 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"We are entering a new world. The technologies of machine learning, speech recognition, and natural language understanding are reaching a nexus of capability." – Bill Gates</i>
+  <i>"Technology trust is a good thing, but control is a better one." – Stephane Nappo</i>
   <!-- QUOTE_END -->
 </p>
