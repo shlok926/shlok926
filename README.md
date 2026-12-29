@@ -10,7 +10,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>26.4°C</b>
+  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>20.7°C</b>
   <!-- WEATHER_END -->
 </p>
 
@@ -42,7 +42,7 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank">Google says attacker copied Gemini 4 Hydrogen and Carbon code</a>
+  <a href="https://wakefield.co/research/glibc-local-privilege-escalation" target="_blank">A 26-year-old glibc bug that gives you root without a password</a>
   <!-- NEWS_END -->
 
 
@@ -74,6 +74,6 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"Amateurs hack systems, professionals hack people." – Bruce Schneier</i>
+  <i>"If you think technology can solve your security problems, then you don't understand the problems and you don't understand the technology." – Bruce Schneier</i>
   <!-- QUOTE_END -->
 </p>
