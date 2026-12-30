@@ -10,7 +10,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>28.0°C</b>
+  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>27.7°C</b>
   <!-- WEATHER_END -->
 </p>
 
@@ -42,7 +42,7 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://wakefield.co/research/glibc-local-privilege-escalation" target="_blank">A 26-year-old glibc bug that gives you root without a password</a>
+  <a href="https://news.ycombinator.com/item?id=51090202" target="_blank">Ask HN: Is requiring Full Disk Access for a coding test normal now?</a>
   <!-- NEWS_END -->
 
 
@@ -74,6 +74,6 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"In the world of cyber security, the last thing you want is a target painted on your back." – Anonymous</i>
+  <i>"One of the main cyber-risks is to think they don’t exist." – Stephane Nappo</i>
   <!-- QUOTE_END -->
 </p>
