@@ -10,7 +10,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>20.7°C</b>
+  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>28.0°C</b>
   <!-- WEATHER_END -->
 </p>
 
@@ -37,7 +37,7 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  Stay tuned for the latest CVE updates.
+  <a href="https://github.com/advisories/GHSA-fqqw-8w82-9whr" target="_blank">CVE-2026-162103 [HIGH]: HTML Minifier: Template injection through escaped template delimiters that minification decodes</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
@@ -74,6 +74,6 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"If you think technology can solve your security problems, then you don't understand the problems and you don't understand the technology." – Bruce Schneier</i>
+  <i>"In the world of cyber security, the last thing you want is a target painted on your back." – Anonymous</i>
   <!-- QUOTE_END -->
 </p>
