@@ -10,7 +10,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>27.7°C</b>
+  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>21.0°C</b>
   <!-- WEATHER_END -->
 </p>
 
@@ -37,12 +37,12 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://github.com/advisories/GHSA-fqqw-8w82-9whr" target="_blank">CVE-2026-162103 [HIGH]: HTML Minifier: Template injection through escaped template delimiters that minification decodes</a>
+  <a href="https://github.com/advisories/GHSA-cpqq-22v3-2wfm" target="_blank">CVE-2026-15978 [CRITICAL]: SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://news.ycombinator.com/item?id=51090202" target="_blank">Ask HN: Is requiring Full Disk Access for a coding test normal now?</a>
+  <a href="https://csrc.nist.gov/projects/crypto-transitions" target="_blank">NIST – Cryptographic Algorithm Transitions</a>
   <!-- NEWS_END -->
 
 
@@ -74,6 +74,6 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"One of the main cyber-risks is to think they don’t exist." – Stephane Nappo</i>
+  <i>"There are only two types of companies: those that have been hacked, and those that will be." – Robert Mueller</i>
   <!-- QUOTE_END -->
 </p>
