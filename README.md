@@ -10,7 +10,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>28.6°C</b>
+  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>27.4°C</b>
   <!-- WEATHER_END -->
 </p>
 
@@ -37,12 +37,12 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  Stay tuned for the latest CVE updates.
+  <a href="https://github.com/advisories/GHSA-w4g8-mp59-hhc3" target="_blank">CVE-2026-162268 [LOW]: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes</a>
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://declauding.org/" target="_blank">Request Your Claude Data</a>
+  <a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence" target="_blank">Claude Sift Beacon Evidence</a>
   <!-- NEWS_END -->
 
 
@@ -74,6 +74,6 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"In the world of cyber security, the last thing you want is a target painted on your back." – Anonymous</i>
+  <i>"Hardware is easy to protect: lock it in a room, chain it to a desk, or buy a spare. Information poses more of a problem." – Bruce Schneier</i>
   <!-- QUOTE_END -->
 </p>
