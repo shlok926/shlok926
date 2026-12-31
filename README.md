@@ -10,7 +10,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>21.0°C</b>
+  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>28.6°C</b>
   <!-- WEATHER_END -->
 </p>
 
@@ -37,12 +37,12 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 ##  Daily Updates
 > **🐛 Latest CVE:** <br/>
 > <!-- CVE_START -->
-  <a href="https://github.com/advisories/GHSA-cpqq-22v3-2wfm" target="_blank">CVE-2026-15978 [CRITICAL]: SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)</a>
+  Stay tuned for the latest CVE updates.
   <!-- CVE_END -->
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://csrc.nist.gov/projects/crypto-transitions" target="_blank">NIST – Cryptographic Algorithm Transitions</a>
+  <a href="https://declauding.org/" target="_blank">Request Your Claude Data</a>
   <!-- NEWS_END -->
 
 
@@ -74,6 +74,6 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"There are only two types of companies: those that have been hacked, and those that will be." – Robert Mueller</i>
+  <i>"In the world of cyber security, the last thing you want is a target painted on your back." – Anonymous</i>
   <!-- QUOTE_END -->
 </p>
