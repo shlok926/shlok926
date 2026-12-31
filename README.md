@@ -10,7 +10,7 @@
 
 <p align="center">
   <!-- WEATHER_START -->
-  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b> | ⛅ <b>27.4°C</b>
+  📍 <b>Pune, India</b> | 🕒 <b>IST (UTC+5:30)</b>
   <!-- WEATHER_END -->
 </p>
 
@@ -42,7 +42,7 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 
 > **📰 Latest Tech News:** <br/>
 > <!-- NEWS_START -->
-  <a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence" target="_blank">Claude Sift Beacon Evidence</a>
+  <a href="https://river.ai/river-1-base" target="_blank">River-1-Base: 2.66T-parameter open-weight model</a>
   <!-- NEWS_END -->
 
 
@@ -74,6 +74,6 @@ I build practical systems at the intersection of **Cyber Security**, **AI**, and
 ---
 <p align="center">
   <!-- QUOTE_START -->
-  <i>"Hardware is easy to protect: lock it in a room, chain it to a desk, or buy a spare. Information poses more of a problem." – Bruce Schneier</i>
+  <i>"If you think technology can solve your security problems, then you don't understand the problems and you don't understand the technology." – Bruce Schneier</i>
   <!-- QUOTE_END -->
 </p>
